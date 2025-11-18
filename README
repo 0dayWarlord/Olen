@@ -1,0 +1,37 @@
+a modern web framework for COBOL
+
+inspired by Elysia.js (https://elysiajs.com)
+
+API Overview
+
+Framework Initialization
+-INIT-OLEN - initialize the framework
+-OLEN-LISTEN - start HTTP server on port
+
+Route Registration
+-OLEN-REGISTER-GET - register GET route
+-OLEN-REGISTER-POST - register POST route
+-OLEN-REGISTER-PUT - register PUT route
+-OLEN-REGISTER-DELETE - register DELETE route
+
+Response Helpers
+-OLEN-SET-RESPONSE-STATUS - set HTTP status code
+-OLEN-SET-RESPONSE-BODY - set response body text
+-OLEN-SET-JSON-RESPONSE - set JSON response (auto Content-Type)
+-OLEN-SET-RESPONSE-HEADER - add custom header
+
+Request Data
+-OLEN-GET-PARAM - get route parameter value
+-OLEN-METHOD - HTTP method (GET, POST, etc.)
+-OLEN-PATH - request path
+-OLEN-BODY - request body
+-OLEN-QUERY-STRING - query string
+
+Middleware
+-OLEN-USE-MIDDLEWARE - register middleware
+
+Validation
+-OLEN-VALIDATE-INT-PARAM - validate integer parameter
+-OLEN-VALIDATE-REQUIRED-FIELD - check required field
+-OLEN-VALIDATE-STRING-LENGTH - validate string length
+-OLEN-VALIDATE-BOOLEAN - validate true/false
